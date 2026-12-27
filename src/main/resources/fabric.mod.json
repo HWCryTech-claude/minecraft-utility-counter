@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "spendcounter",
+	"version": "${version}",
+	"name": "Spend Counter",
+	"description": "Counts wind charges, cobwebs, ender pearls, and other spent items for each player.",
+	"authors": [
+		"Spend Counter"
+	],
+	"license": "MIT",
+	"icon": "assets/spendcounter/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"spendcounter.SpendCounterMod"
+		],
+		"client": [
+			"spendcounter.client.SpendCounterClient"
+		]
+	},
+	"mixins": [
+		"spendcounter.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

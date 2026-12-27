@@ -1,0 +1,21 @@
+{
+	"modmenu.nameTranslation.spendcounter": "Счётчик расхода",
+	"key.category.spendcounter.main": "Счётчик расхода",
+	"key.spendcounter.toggle_hud": "Показать или скрыть расход",
+	"spendcounter.hud.title": "Расход",
+	"spendcounter.hud.session": "сессия",
+	"spendcounter.hud.total": "всего",
+	"spendcounter.command.header.self": "Ваш расход предметов",
+	"spendcounter.command.header.other": "Расход предметов: %s",
+	"spendcounter.command.line": "%s: %s за сессию, %s всего",
+	"spendcounter.command.empty": "Пока ничего не потрачено.",
+	"spendcounter.command.reset.session": "Сессионный счётчик расхода сброшен.",
+	"spendcounter.command.reset.total": "Общий счётчик расхода сброшен.",
+	"spendcounter.command.top.header": "Таблица расхода: %s",
+	"spendcounter.command.top.line": "%s. %s — %s",
+	"spendcounter.command.top.empty": "Этот предмет ещё никто не тратил.",
+	"spendcounter.command.unknown_item": "Неизвестный предмет: %s",
+	"spendcounter.item.minecraft.wind_charge": "Заряд ветра",
+	"spendcounter.item.minecraft.cobweb": "Паутина",
+	"spendcounter.item.minecraft.ender_pearl": "Эндер-жемчуг"
+}

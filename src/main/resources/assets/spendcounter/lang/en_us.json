@@ -1,0 +1,21 @@
+{
+	"modmenu.nameTranslation.spendcounter": "Spend Counter",
+	"key.category.spendcounter.main": "Spend Counter",
+	"key.spendcounter.toggle_hud": "Toggle spend HUD",
+	"spendcounter.hud.title": "Spent",
+	"spendcounter.hud.session": "session",
+	"spendcounter.hud.total": "total",
+	"spendcounter.command.header.self": "Your spent items",
+	"spendcounter.command.header.other": "Spent items: %s",
+	"spendcounter.command.line": "%s: %s session, %s total",
+	"spendcounter.command.empty": "No spent items recorded yet.",
+	"spendcounter.command.reset.session": "Session spend counter reset.",
+	"spendcounter.command.reset.total": "Total spend counter reset.",
+	"spendcounter.command.top.header": "Spend leaderboard: %s",
+	"spendcounter.command.top.line": "%s. %s — %s",
+	"spendcounter.command.top.empty": "Nobody has spent this item yet.",
+	"spendcounter.command.unknown_item": "Unknown item: %s",
+	"spendcounter.item.minecraft.wind_charge": "Wind Charge",
+	"spendcounter.item.minecraft.cobweb": "Cobweb",
+	"spendcounter.item.minecraft.ender_pearl": "Ender Pearl"
+}
