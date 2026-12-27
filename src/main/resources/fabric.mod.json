@@ -3,7 +3,7 @@
 	"id": "spendcounter",
 	"version": "${version}",
 	"name": "Spend Counter",
-	"description": "Counts wind charges, cobwebs, ender pearls, and other spent items for each player.",
+	"description": "Tracks how many pearls, wind charges, cobwebs, potions, and durability the opponent spent in a duel.",
 	"authors": [
 		"Spend Counter"
 	],

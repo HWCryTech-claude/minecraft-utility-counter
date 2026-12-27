@@ -32,6 +32,9 @@ public final class SpendConfig {
 	public boolean trackAllItems = true;
 	public List<String> featuredItems = new ArrayList<>(DEFAULT_FEATURED);
 	public List<String> extraTrackedItems = new ArrayList<>();
+	public int hudX = -1;
+	public int hudY = 8;
+	public boolean hudVisible = true;
 
 	private SpendConfig() {
 	}
@@ -103,6 +106,9 @@ public final class SpendConfig {
 		}
 		if (extraTrackedItems == null) {
 			extraTrackedItems = new ArrayList<>();
+		}
+		if (hudY < 0) {
+			hudY = 8;
 		}
 		return this;
 	}
