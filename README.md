@@ -40,6 +40,10 @@ Fabric-мод для Minecraft **1.21.11**. Во время дуэли счит�
 
 Для разработки с Gradle нужна Java 25, сам мод собирается под Java 21.
 
+## Сборка через GitHub
+
+В репозитории есть workflow `.github/workflows/build.yml`. После пуша в `main` GitHub Actions собирает мод и кладёт `spendcounter-1.0.0.jar` в артефакт **spendcounter** на странице запуска Actions. Сборку можно запустить и вручную через **Run workflow**.
+
 ## Настройка
 
 После первого запуска появится `config/spendcounter.json`. Там хранятся позиция панели и список предметов.
